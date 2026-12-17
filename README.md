@@ -1,4 +1,4 @@
-# RA_ONE-2026-10-18_15-45-59
+# RA_ONE-vr-hand-tracking-glove
 
 Real-Time 3-DOF Wrist and 5-Finger Tracking Bridge
 This repository contains the firmware and software required to build a real-time, low-latency bridge between custom physical hand-tracking hardware and a Unity 3D simulation. It captures 3 Degrees of Freedom (Pitch, Roll, Yaw) for wrist orientation using an IMU, alongside independent flex data for five fingers, and maps them to a rigged 3D hand model.
